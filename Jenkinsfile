@@ -14,8 +14,8 @@ pipeline {
     }
 
     environment {
-        // CAMBIA TU_USUARIO por tu usuario de GitHub, en minúsculas
-        IMAGE_REPO = 'ghcr.io/TU_USUARIO/gestor-documentos'
+        // CAMBIA 3dwinc4astro por tu usuario de GitHub, en minúsculas
+        IMAGE_REPO = 'ghcr.io/3dwinc4astro/gestor_archivos'
         NAMESPACE  = 'docs'
         APP        = 'gestor-documentos'
     }

@@ -12,9 +12,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/TU_USUARIO/gestor-documentos/internal/api"
-	"github.com/TU_USUARIO/gestor-documentos/internal/metrics"
-	"github.com/TU_USUARIO/gestor-documentos/internal/storage"
+	"github.com/3dwinc4astro/gestor_archivos/internal/api"
+	"github.com/3dwinc4astro/gestor_archivos/internal/metrics"
+	"github.com/3dwinc4astro/gestor_archivos/internal/storage"
 )
 
 func main() {

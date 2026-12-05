@@ -11,8 +11,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/TU_USUARIO/gestor-documentos/internal/metrics"
-	"github.com/TU_USUARIO/gestor-documentos/internal/storage"
+	"github.com/3dwinc4astro/gestor_archivos/internal/metrics"
+	"github.com/3dwinc4astro/gestor_archivos/internal/storage"
 )
 
 func newTestServer(t *testing.T, maxBytes int64) http.Handler {

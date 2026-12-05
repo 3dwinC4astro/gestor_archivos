@@ -1,4 +1,4 @@
-module github.com/TU_USUARIO/gestor-documentos
+module github.com/3dwinc4astro/gestor_archivos
 
 go 1.24
 

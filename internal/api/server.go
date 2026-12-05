@@ -16,8 +16,8 @@ import (
 
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 
-	"github.com/TU_USUARIO/gestor-documentos/internal/metrics"
-	"github.com/TU_USUARIO/gestor-documentos/internal/storage"
+	"github.com/3dwinc4astro/gestor_archivos/internal/metrics"
+	"github.com/3dwinc4astro/gestor_archivos/internal/storage"
 )
 
 //go:embed ui.html

@@ -95,11 +95,11 @@ go version && docker version && kind version && kubectl version --client && helm
 
 1. Crea un repositorio **público** vacío en GitHub llamado `gestor-documentos`.
 2. Copia en él todos los archivos de este proyecto.
-3. Reemplaza `TU_USUARIO` por tu usuario de GitHub **en minúsculas** en todo el proyecto:
+3. Reemplaza `3dwinc4astro` por tu usuario de GitHub **en minúsculas** en todo el proyecto:
 
    ```bash
    # macOS: usa  sed -i ''  en lugar de  sed -i
-   grep -rl TU_USUARIO . | xargs sed -i 's/TU_USUARIO/tu-usuario/g'
+   grep -rl 3dwinc4astro . | xargs sed -i 's/3dwinc4astro/tu-usuario/g'
    ```
 
 4. Descarga las dependencias (esto crea `go.sum`, que **debes subir** al repositorio):

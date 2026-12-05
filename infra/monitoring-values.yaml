@@ -1,0 +1,28 @@
+# Valores para el chart kube-prometheus-stack (Prometheus + Grafana + Alertmanager).
+#   helm install monitoring prometheus-community/kube-prometheus-stack \
+#     -n monitoring --create-namespace -f infra/monitoring-values.yaml
+
+grafana:
+  adminPassword: "cambia-esta-clave"
+  sidecar:
+    dashboards:
+      enabled: true
+      label: grafana_dashboard
+      searchNamespace: ALL   # lee los dashboards de cualquier namespace (el nuestro está en "docs")
+
+prometheus:
+  prometheusSpec:
+    # Sin esto, Prometheus solo leería ServiceMonitors con la etiqueta release=monitoring
+    serviceMonitorSelectorNilUsesHelmValues: false
+    ruleSelectorNilUsesHelmValues: false
+    retention: 3d
+
+# En kind estos componentes no exponen métricas y generarían alertas falsas
+kubeEtcd:
+  enabled: false
+kubeScheduler:
+  enabled: false
+kubeControllerManager:
+  enabled: false
+kubeProxy:
+  enabled: false

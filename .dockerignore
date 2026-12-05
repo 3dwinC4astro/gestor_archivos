@@ -1,0 +1,10 @@
+.git
+.github
+data
+docs
+infra
+k8s
+scripts
+*.md
+coverage.out
+.scannerwork

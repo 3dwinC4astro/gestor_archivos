@@ -1,0 +1,6 @@
+data/
+coverage.out
+.scannerwork/
+/server
+kubeconfig-interno.yaml
+*.bin

@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: gestor-documentos
+  namespace: docs
+  labels:
+    app: gestor-documentos
+spec:
+  selector:
+    app: gestor-documentos
+  ports:
+    - name: http
+      port: 80
+      targetPort: http

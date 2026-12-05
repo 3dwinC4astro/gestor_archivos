@@ -1,0 +1,38 @@
+# Jenkins y SonarQube en contenedores, en tu máquina.
+#   docker compose -f infra/docker-compose.yml up -d --build
+# Requiere que el clúster kind ya exista (crea la red "kind" que usa Jenkins para llegar a Kubernetes).
+services:
+  jenkins:
+    build: ./jenkins
+    container_name: jenkins
+    ports:
+      - "8080:8080"
+    volumes:
+      - jenkins_home:/var/jenkins_home
+    networks: [ci, kind]
+    restart: unless-stopped
+
+  sonarqube:
+    image: sonarqube:community
+    container_name: sonarqube
+    ports:
+      - "9000:9000"
+    environment:
+      SONAR_ES_BOOTSTRAP_CHECKS_DISABLE: "true"
+    volumes:
+      - sonar_data:/opt/sonarqube/data
+      - sonar_extensions:/opt/sonarqube/extensions
+      - sonar_logs:/opt/sonarqube/logs
+    networks: [ci]
+    restart: unless-stopped
+
+networks:
+  ci: {}
+  kind:
+    external: true
+
+volumes:
+  jenkins_home: {}
+  sonar_data: {}
+  sonar_extensions: {}
+  sonar_logs: {}
